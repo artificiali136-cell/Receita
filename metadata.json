@@ -1,0 +1,6 @@
+{
+  "name": "60 Easy Japanese & Asian Recipes",
+  "description": "Discover 60 delicious Japanese & Asian recipes by Reina Fujimoto. Instant digital PDF ebook for $9 USD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
